@@ -1,0 +1,22 @@
+
+Rank 26 order 12131*121 modulo δ^39
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+B [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 7, 7, 8, 9, 9, 9, 9, 10, 10, 12, 14, 15, 21]
+L [0, 0, 4, 5, 8, 13, 23, 28]
+largest poles (alpha,beta,v,coeff,pole)
+28 15 9 46 34
+28 21 11 351 38
+max 38
+whole sector: maximum 38 sum 371
+
+Rank 28 order 12131*121 modulo δ^39
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+B [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 7, 7, 8, 9, 9, 9, 9, 10, 10, 12, 14, 15, 21]
+L [0, 0, 4, 5, 8, 13, 23, 28]
+largest poles (alpha,beta,v,coeff,pole)
+28 15 9 601 34
+28 21 11 999 38
+max 38
+whole sector: maximum 38 sum 371

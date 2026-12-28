@@ -1,0 +1,8 @@
+Specialization of a0, b0, i, square root of two, primitive root 754 831 1013 955 194
+Initial parameters 1054 1150 863 1008 Jacobian 566
+Words satisfying the constraints, stationarity and height equations modulo t^28 113
+position rank 32 degrees [10, 8, 8, 8, 8, 8, 8, 10]
+pairs of rank 8 by sufficient degree {4: 18, 5: 4, 6: 6}
+total 551
+Contacts in direct test 849 columns 553
+Ranks from direct test [1, 17, 137, 249, 361, 459, 511, 511, 536, 542, 548, 548, 549, 550, 550, 551]

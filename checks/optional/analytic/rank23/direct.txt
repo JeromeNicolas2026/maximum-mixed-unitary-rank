@@ -1,0 +1,9 @@
+Differences at the initial point for z=v=0 [0, 0, 0, 0, 318, 146, 146]
+initial parameters [693, 314, 276, 449, 1001, 971, 769] [0, 0, 0, 0, 0, 0, 0]
+Height Jacobian determinant 462
+Competing profile (0, 1) fourth-order coefficient 734
+Competing profile (5, 0) fourth-order coefficient 853
+Square roots for the reference pair 53 217
+Constraints, stationarity and height verified for 112 words modulo t^18
+Contacts in direct test 825 columns 507
+Ranks from direct test [211, 389, 482, 496, 503, 503, 504, 504, 505]

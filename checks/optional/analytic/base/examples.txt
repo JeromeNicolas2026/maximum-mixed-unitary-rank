@@ -1,0 +1,5 @@
+Shape gains at D and A 75/64 245/64
+Selected profiles and strict inequalities 9 27
+Norm of c squared modulo 37 8
+Height Jacobian determinant 823
+Three-sum determinant coefficients modulo 1297 [0, 188, 679, 86]

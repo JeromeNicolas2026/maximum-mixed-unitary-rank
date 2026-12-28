@@ -1,0 +1,17 @@
+# LaTeX byproducts. The .out files under checks/ are reference data.
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.toc
+/paper/*.synctex.gz
+/paper/*.fls
+/paper/*.fdb_latexmk
+/paper/*.bbl
+/paper/*.blg
+
+# Local environments and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

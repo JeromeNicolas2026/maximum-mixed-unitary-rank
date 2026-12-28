@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript, version v05b, and identify the revision used for the calculations."
+title: "The maximum mixed-unitary rank at fixed Choi rank"
+version: "v05b"
+authors:
+  - family-names: Nicolas
+    given-names: Jérôme
+    orcid: "https://orcid.org/0009-0000-8574-8103"
+preferred-citation:
+  type: unpublished
+  title: "The maximum mixed-unitary rank at fixed Choi rank"
+  authors:
+    - family-names: Nicolas
+      given-names: Jérôme
+      orcid: "https://orcid.org/0009-0000-8574-8103"
+  year: 2026
+  notes: "Manuscript, version v05b."

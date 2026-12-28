@@ -1,0 +1,7 @@
+Second premier 100057
+Jacobienne 22815
+Déterminant des hauteurs modulo p 1577
+Déterminant hermitien initial normalisé 90232
+Équations stationnaires, hauteurs et contraintes vérifiées sur les 50 branches modulo t^8.
+Rangs des matrices triangulaires [39, 78, 118, 159, 200, 241]
+Dérivées par quarts de tour compatibles sur toutes les branches.

@@ -1,0 +1,8 @@
+Jacobienne [770.28950 +/- 4.52e-7]
+Déterminant des hauteurs [2.72259892e+10 +/- 13.7]
+Variations exclues ['[-1.0000000 +/- 3e-13]', '[-1.6625416 +/- 1.54e-8]', '[-0.28661567 +/- 2.59e-9]', '[-0.37592591 +/- 2.09e-9]', '[-0.66254158 +/- 4.67e-9]', '[-1.4866131 +/- 3.27e-8]', '[-2.6264764 +/- 2.58e-8]', '[-1.1398632 +/- 4.17e-8]']
+Jacobienne 98619881
+Déterminant des hauteurs modulo p 470371763
+Déterminant hermitien initial normalisé 211218006
+Équations stationnaires, hauteurs et contraintes vérifiées sur les 50 branches modulo t^8.
+Rangs des matrices triangulaires [39, 78, 118, 159, 200, 241]

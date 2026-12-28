@@ -1,0 +1,7 @@
+Rank of the height differential: 15. Pivot: 303807105/479174066176
+Compatibility fixes the perturbation coefficients -3/8 and 3/8.
+Mixed derivative after projection, in units of 315/52:
+[-21, -31,  2]
+[-31, -31,  2]
+[ 52,  20, -4]
+Integer determinant: 840

@@ -1,0 +1,6 @@
+Rank 22 maximum degree 17
+Height Jacobian determinant 360
+Degree 8 coefficient of competing height minus maximum 645
+Degree 8 coefficient of competing height minus maximum 1563
+Matrix 601 463
+211 346 377 379 420 445 449 449 455 455 455 459 459 459 459 459 460 461

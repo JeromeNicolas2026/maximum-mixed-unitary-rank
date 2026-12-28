@@ -1,0 +1,9 @@
+Inclusion et contraction validées. (B-1)/u, c, A : [-6.500000000 +/- 3e-14] [23.35691898 +/- 2.54e-9] [18.35092866 +/- 2.88e-9]
+Bornes du pentagone validées.
+Colonnes des hauteurs [21, 31, 14, 19, 29, 9, 16, 30, 8, 13, 10, 32, 5, 33, 3, 12, 17, 4, 28, 27, 25, 11, 38, 39, 2, 20, 18, 34, 6, 26, 1, 7, 35, 37]
+Mineur des hauteurs [3.931275e-358 +/- 2.54e-365]
+Perte minimale au premier ordre [1.84752e-14 +/- 8.62e-21]
+120 contraintes, hauteurs et 1200 équations angulaires d'origine compatibles
+Modules des déterminants bordés, minimum minoré par [3.000000e+23 +/- 1e+12]
+Mineur initial, ordre 70 [-2.5525700e-648 +/- 1.04e-656]
+Mineur normalisé, ordre 89 [4.4405327e-632 +/- 1.33e-640]

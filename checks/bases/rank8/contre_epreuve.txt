@@ -1,0 +1,17 @@
+Inclusion et contraction validées. (B-1)/u, c, A : [-6.500000000 +/- 3e-14] [18.00000000 +/- 1e-13] [14.14213562 +/- 3.74e-9]
+Mineur des hauteurs [8.319792e-1061 +/- 3.50e-1068]
+Perte minimale au premier ordre [1.84752e-40 +/- 8.62e-47]
+80 contraintes, hauteurs et 640 équations angulaires d'origine compatibles
+Modules des déterminants bordés, minimum minoré par [1.388889e+78 +/- 1.12e+71]
+Mineur initial, ordre 50 [-1.9183349e-1360 +/- 1.58e-1368]
+Mineur normalisé, ordre 55 [4.5422278e-966 +/- 5.24e-975]
+Dérivées par quarts de tour. Mineur d’ordre 55 [4.5422278e-966 +/- 5.24e-975]
+Champs. Inclusion, nombre d'égalités, plus petit module, plus grand module inactif True 13 [0.074815149 +/- 4.05e-10] [0.83973805 +/- 2.05e-9]
+Mineur de rang 42 des hauteurs [1.687956e+7 +/- 0.195]
+Perte minimale des autres décalages [7.5619817e-5 +/- 3.60e-13]
+Hessiennes définies négatives 106
+Rang 42 mineur initial 41 [-26499.83 +/- 3.81e-3] mineur normalisé [-34.98298 +/- 1.13e-6]
+Rang 18 mineur initial 11 [-173.3542 +/- 1.62e-5] mineur normalisé [0.1752896 +/- 7.39e-9]
+Listes avec 1, 2, 3 ou 4 maxima locaux après déformation [6, 12, 9, 4]
+Mineur des douze colonnes complémentaires [1.534467e+16 +/- 3.05e+9]
+Les 106 hessiennes et vitesses locales sont compatibles avec les quarts de tour.

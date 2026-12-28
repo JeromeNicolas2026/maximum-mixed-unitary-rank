@@ -1,0 +1,13 @@
+Initial parameters
+(15*sqrt(2) + 14*sqrt(3))/46 693
+-4325/2116 - 875*sqrt(6)/1058 314
+1190*sqrt(6)/529 + 2941/529 276
+80/23 - 25*sqrt(6)/46 449
+300/23 - 90*sqrt(6)/23 1001
+-2023*sqrt(6)/203136 - 11023/677120 971
+4473145189*sqrt(6)/27509489664 + 55126070867/110037958656 769
+Competing height differences
+-84595*sqrt(6)/6716184 - 552055/17909824 734
+104055/17909824 - 16345*sqrt(6)/6716184 853
+Jacobian determinant from the limiting equations 462
+Derivative of the difference of slopes -54/5 + 9*sqrt(6)/2

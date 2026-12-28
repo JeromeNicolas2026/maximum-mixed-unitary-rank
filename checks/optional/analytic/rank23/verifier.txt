@@ -1,0 +1,18 @@
+Differences at the initial point for z=v=0 [0, 0, 0, 0, 318, 146, 146]
+initial parameters [693, 314, 276, 449, 1001, 971, 769] [0, 0, 0, 0, 0, 0, 0]
+Height Jacobian determinant 462
+Competing profile (0, 1) fourth-order coefficient 734
+Competing profile (5, 0) fourth-order coefficient 853
+Square roots for the reference pair 53 217
+Constraints, stationarity and height verified for 112 words modulo t^18
+Invariants [30, 51, 60, 66, 69, 69, 70] antisymmetric sector of the reference pair [8, 14, 14, 14, 14, 14, 14, 15]
+position 0 [14, 26, 30, 30, 32] [2, 4]
+position 1 [14, 24, 32] [2, 4]
+position 2 [14, 24, 32] [2, 4]
+position 3 [14, 24, 32] [2, 4]
+position 4 [14, 24, 32] [2, 4]
+position 5 [14, 24, 32] [2, 4]
+position 6 [14, 26, 30, 30, 32] [2, 4]
+position rank 32 degrees [4, 2, 2, 2, 2, 2, 4]
+pairs of rank 8 by sufficient degree {1: 15, 2: 2, 3: 4}
+total 505

@@ -1,0 +1,11 @@
+
+Rank 22 order 1112111 modulo δ^18
+Height Jacobian determinant 360
+Degree 8 coefficient of competing height minus maximum 645
+Degree 8 coefficient of competing height minus maximum 1563
+Words checked for constraint, stationarity and height 101
+Invariants 71 columns [29, 44, 53, 53, 54, 63, 65, 65, 67, 67, 67, 67, 67, 67, 67, 67, 68, 69]
+Sufficient degree for invariants 17
+Rank at every position 32 sufficient degrees [11, 5, 5, 6, 5, 5, 11]
+Rank 8 for every pair, counts by sufficient degree {1: 15, 4: 2, 5: 4}
+Total rank 461

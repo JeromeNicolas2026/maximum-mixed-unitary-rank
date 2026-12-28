@@ -1,0 +1,66 @@
+
+Rank 25 order 12131121 modulo δ^16
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+product 25_inv size 87 exponent 12
+product 25_pos1 size 36 exponent 7
+product 25_pos2 size 36 exponent 5
+product 25_pos3 size 36 exponent 5
+product 25_pos4 size 36 exponent 5
+product 25_pos5 size 36 exponent 5
+product 25_pos6 size 36 exponent 4
+product 25_pos7 size 36 exponent 5
+product 25_pos8 size 36 exponent 7
+
+Rank 26 order 12131*121 modulo δ^40
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+product 26_inv size 105 exponent 38
+product 26_pos1 size 40 exponent 7
+product 26_pos2 size 40 exponent 6
+product 26_pos3 size 40 exponent 6
+product 26_pos4 size 40 exponent 9
+product 26_pos5 size 40 exponent 14
+product 26_pos7 size 40 exponent 13
+product 26_pos8 size 40 exponent 9
+product 26_pos9 size 40 exponent 7
+
+Rank 27 order 12131121 modulo δ^16
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+product 27_inv size 87 exponent 12
+product 27_pos1 size 36 exponent 7
+product 27_pos2 size 36 exponent 5
+product 27_pos3 size 36 exponent 5
+product 27_pos4 size 82 exponent 2
+product 27_pos5 size 36 exponent 5
+product 27_pos6 size 36 exponent 4
+product 27_pos7 size 36 exponent 5
+product 27_pos8 size 36 exponent 7
+
+Rank 28 order 12131*121 modulo δ^40
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+product 28_inv size 105 exponent 38
+product 28_pos1 size 40 exponent 7
+product 28_pos2 size 40 exponent 6
+product 28_pos3 size 40 exponent 6
+product 28_pos4 size 90 exponent 4
+product 28_pos5 size 40 exponent 14
+product 28_pos7 size 40 exponent 13
+product 28_pos8 size 40 exponent 9
+product 28_pos9 size 40 exponent 7
+
+Rank 29 order 12131121 modulo δ^16
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+product 29_inv size 87 exponent 12
+product 29_pos1 size 36 exponent 7
+product 29_pos2 size 82 exponent 2
+product 29_pos3 size 36 exponent 5
+product 29_pos4 size 36 exponent 5
+product 29_pos5 size 36 exponent 5
+product 29_pos6 size 36 exponent 4
+product 29_pos7 size 82 exponent 2
+product 29_pos8 size 36 exponent 7
+45 polynomial identities verified

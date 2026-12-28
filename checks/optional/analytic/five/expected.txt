@@ -1,0 +1,11 @@
+Minors and radial response 0 [1, 11/4, 3/2, 1, 3/2] 5
+Minors and radial response 10 [3, 35/4, 7, 13/4, 3/2] 3
+First-order winners [1, 2, 3, 4, 6, 7, 8, 9, 11, 14, 16, 17, 18, 19] [2, 3, 6, 8, 9, 10, 11, 16, 18, 19]
+Determinants -648 81/16
+Amplitude and derivative 14/9 -10/3
+Two lists 27 58
+Field 2 8 17
+Field 3 8 17
+Final two-coordinate determinant -5*p_3/3
+Five real columns with scaled imaginary directions 140*p_3/243
+Icosahedral moments and equality parameters verified

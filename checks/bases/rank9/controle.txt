@@ -1,0 +1,6 @@
+Inclusion et contraction validées. (B-1)/u, c, A [-6.500000000 +/- 3e-14] [21.00000000 +/- 1e-13] [16.49915823 +/- 2.32e-9]
+Mineur des hauteurs [2.055125e-358 +/- 4.89e-365]
+Perte minimale au premier ordre [1.84752e-14 +/- 8.62e-21]
+100 contraintes, hauteurs et 900 équations angulaires d'origine compatibles
+Modules des déterminants bordés, minimum minoré par [7.324219e+24 +/- 2.51e+17]
+Contrôle direct des 33 réponses et de leurs dérivées, écart maximal [2.306e-324 +/- 1.22e-328]

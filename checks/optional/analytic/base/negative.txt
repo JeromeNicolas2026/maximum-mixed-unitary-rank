@@ -1,0 +1,56 @@
+
+Rank 25 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+
+Rank 25 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Rank 25 reversed area gradient detected
+Height Jacobian determinant 823
+Rank 25 premature termination detected
+
+Rank 26 order 12131*121 modulo δ^8
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+
+Rank 26 order 12131*121 modulo δ^8
+Height Jacobian determinant 823
+Rank 26 reversed area gradient detected
+Height Jacobian determinant 823
+Rank 26 premature termination detected
+
+Rank 27 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+
+Rank 27 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Rank 27 reversed area gradient detected
+Height Jacobian determinant 823
+Rank 27 premature termination detected
+
+Rank 28 order 12131*121 modulo δ^8
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+
+Rank 28 order 12131*121 modulo δ^8
+Height Jacobian determinant 823
+Rank 28 reversed area gradient detected
+Height Jacobian determinant 823
+Rank 28 premature termination detected
+
+Rank 29 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+
+Rank 29 order 12131121 modulo δ^8
+Height Jacobian determinant 823
+Rank 29 reversed area gradient detected
+Height Jacobian determinant 823
+Rank 29 premature termination detected
+
+Rank 25 order 12131121 modulo δ^16
+Height Jacobian determinant 823
+Words checked for constraint, stationarity and height 116
+Rank 25 invariant pivots with and without profile 8 87 86
+Rank 25 altered product rejected at degree 12

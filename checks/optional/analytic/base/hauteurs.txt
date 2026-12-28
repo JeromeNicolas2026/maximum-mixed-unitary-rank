@@ -1,0 +1,16 @@
+Minors 9*(X + 3)*(32*X + 47)/32768 0 8505*(X + 3)*(324864*X**2 + 972832*X - 1107927)/536870912
+Maximizing profiles [(3, 1, 1), (3, 1, 0), (2, 1, 1), (2, 1, 0), (3, 2, 0), (3, 0, 0), (2, 2, 0), (4, 0, 0), (5, 2, 1)]
+Counts [20, 20, 20, 20, 10, 10, 10, 5, 1] total 116
+U0 negative, U5 zero and difference multiplied by Y strictly below −5 for the other 27 profiles
+Norm of c² 415600711189754258129845078195/33655275155193429004651836997632
+p, x, c, s, t, square root of 3, i 1297 680 202 649 811 376 36
+Rank, norm of Z, g, rho, tau 25 -2444281/122247 583 539 529
+Rank, norm of Z, g, rho, tau 26 -7188955/490821 625 356 1191
+Rank, norm of Z, g, rho, tau 27 -152095/6768 332 370 1293
+Rank, norm of Z, g, rho, tau 28 -458713/27636 198 873 49
+Rank, norm of Z, g, rho, tau 29 -52635/2021 351 790 631
+U2 through U6 [531, 483, 865, 0, 996]
+Jacobian determinant for the fourth-order height differences 823
+Pentagon response [0, 1, 1, -1, -1] 5
+Pentagon response [0, 1, 2, -2, -1] 3
+Pentagon coefficient J -611/640

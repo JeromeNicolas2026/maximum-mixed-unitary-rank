@@ -1,0 +1,14 @@
+Differences at the initial point for z=v=0 [0, 0, 0, 0, 318, 146, 146]
+initial parameters [693, 314, 276, 449, 1001, 971, 769] [0, 0, 0, 0, 0, 0, 0]
+Height Jacobian determinant 462
+Competing profile (0, 1) fourth-order coefficient 734
+Competing profile (5, 0) fourth-order coefficient 853
+Omitted columns [(22, 20), (22, 21)]
+Degree 0 size 211 constant determinant 632
+Degree 1 size 178 constant determinant 176
+Degree 2 size 93 constant determinant 602
+Degree 3 size 14 constant determinant 273
+Degree 4 size 7 constant determinant 804
+Degree 6 size 1 constant determinant 577
+Degree 8 size 1 constant determinant 378
+Valuation and coefficient (448, 191)

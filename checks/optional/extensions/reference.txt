@@ -1,0 +1,28 @@
+annexe A, t = 10^-3 ; base r = 22
+  ok      trois familles X1, X2, X3 de meme partie quadratique, solutions exactes (Krawczyk, dimensions 100 et 59), a(t) = 1.6025127
+  ok      la reflexion propage les egalites aux listes completes
+  ok      r = 22, delta = 1/50, F = S, J = [(2, 0), (3, 0), (4, 0)] : parametres exacts
+  ok      g sans entree nulle
+      ecarts des champs a (1,...,1) : {(2, 0): '0.0037', (3, 0): '0.0061', (2, 1): '0.0061', (4, 0): '0.0055', (3, 1): '0.0055', (4, 1): '0.022', (6, 1): '0.069'} ; |g| : ['0.17', '0.25', '0.19', '0.24', '0.25']
+  ok      profil (2, 0) : exactement 20 maximiseurs, ecart aux autres - ; complet : 3617504 cubes
+  ok      profil (3, 0) : exactement 14 maximiseurs, ecart aux autres 0.001998 ; complet : 3446944 cubes
+  ok      profil (4, 0) : exactement 10 maximiseurs, ecart aux autres 0.0007972 ; complet : 3381472 cubes
+  ok      profil (2, 1) : liste finie, 1 maximiseur(s) parmi 20 points critiques ; complet : 3450400 cubes
+  ok      profil (3, 1) : liste finie, 1 maximiseur(s) parmi 20 points critiques ; complet : 3388704 cubes
+  ok      profil (4, 1) : liste finie, 1 maximiseur(s) parmi 20 points critiques ; complet : 2791872 cubes
+  ok      profil (6, 1) : liste finie, 1 maximiseur(s) parmi 20 points critiques ; complet : 2367744 cubes
+      listes : 37 s
+  ok      partie 1 : les trois champs distingues sont independants sur C
+  ok      partie 1, profil (2, 0) : les differences engendrent l'hyperplan reel de dimension neuf
+  ok      partie 1, profil (3, 0) : les differences engendrent l'hyperplan reel de dimension neuf
+  ok      partie 1, profil (4, 0) : les differences engendrent l'hyperplan reel de dimension neuf
+  ok      partie 2 (deux groupes nouveaux) : rang 50 sur les produits de differences, ||I - Y G|| <= 2e-153
+  ok      partie 3 : rang 40 (41 lignes), ||I - Y G|| <= 3e-150
+  ok      bloc d'un groupe nouveau : 11790 differences issues de 1310 contacts (beta, z), rang 240 = 20 + 10 p, ||I - Y G|| <= 2e-144, sans le lemme 7.2
+  ok      d_p + b (20 + 10 p) + 50 b (b-1)/2 = d_(p+5b) (identite verifiee pour b <= 200), ici d_27 = 701, d_32 = 991
+      blocs : 150 s
+  ok      DIRECT b = 1, r = 27 : 1201 points de A tires au hasard, mineur 701 x 701 (sur 703 colonnes) non nul, ||I - Y G|| <= 2e-26 : e(A) >= 701 = d_27
+      (96 s)
+  ok      DIRECT b = 2, r = 32 : 1641 points de A tires au hasard, mineur 991 x 991 (sur 993 colonnes) non nul, ||I - Y G|| <= 2e-24 : e(A) >= 991 = d_32
+      (281 s)
+BILAN b2_extension : TOUT EST CONFORME (527 s)
